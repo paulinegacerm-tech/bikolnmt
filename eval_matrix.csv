@@ -1,0 +1,9 @@
+Direction,Model,BLEU,chrF++,TER
+viga2eng,Zero-shot baseline,9.95,40.24,88.48
+viga2eng,Fine-tuned LoRA,99.27,99.51,0.46
+eng2viga,Zero-shot baseline,3.39,28.92,96.36
+eng2viga,Fine-tuned LoRA,99.22,99.43,0.7
+baras2eng,Zero-shot baseline,11.52,42.92,80.37
+baras2eng,Fine-tuned LoRA,98.81,99.36,0.59
+eng2baras,Zero-shot baseline,3.66,30.89,92.45
+eng2baras,Fine-tuned LoRA,98.83,99.3,0.91

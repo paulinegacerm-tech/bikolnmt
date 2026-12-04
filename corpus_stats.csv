@@ -1,0 +1,4 @@
+Language,Sentences,Tokens,Types,TTR,Mean len,Std len,Min,Max
+English,1590,10093,278,0.0275,6.35,0.94,3,9
+Viga (N. Bikol),1590,12458,232,0.0186,7.71,1.31,3,10
+Baras (S. Bikol),1590,12437,229,0.0184,7.71,1.31,3,10
